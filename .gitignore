@@ -1,0 +1,11 @@
+backend/.env
+backend/.venv/
+backend/storage/
+backend/model_weights/
+backend/**/__pycache__/
+backend/**/*.pyc
+frontend/node_modules/
+frontend/dist/
+.venv/
+.vscode/
+*.local
