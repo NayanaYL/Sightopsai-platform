@@ -9,3 +9,31 @@ frontend/dist/
 .venv/
 .vscode/
 *.local
+# Python environments
+.venv/
+.venv311/
+venv/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local dependency backup
+backend/requirements_py314_backup.txt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Frontend
+node_modules/
+dist/
+
+# Model weights and generated data
+*.pt
+*.pth
+*.onnx
+*.ckpt
+backend/model_weights/
+backend/storage/
